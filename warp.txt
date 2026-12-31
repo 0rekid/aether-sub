@@ -1,0 +1,4 @@
+aether://162.159.199.1:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun#h3ip1
+aether://162.159.198.2:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun#h3ip2
+aether://[2606:4700:103::1]:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun#h3ip3
+aether://[2606:4700:103::2]:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun#h3ip4
