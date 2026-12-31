@@ -1,0 +1,8 @@
+aether://162.159.199.1:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun#h3ip1
+aether://162.159.199.1:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun&psiphon=chain&psiphon_mode=auto&psiphon_bundled=0#h3ip1p
+aether://162.159.198.2:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun#h3ip2
+aether://162.159.198.2:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun&psiphon=chain&psiphon_mode=auto&psiphon_bundled=0#h3ip2p
+aether://[2606:4700:103::1]:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun#h3ip3
+aether://[2606:4700:103::1]:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun&psiphon=chain&psiphon_mode=auto&psiphon_bundled=0#h3ip3p
+aether://[2606:4700:103::2]:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun#h3ip4
+aether://[2606:4700:103::2]:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun&psiphon=chain&psiphon_mode=auto&psiphon_bundled=0#h3ip4p
